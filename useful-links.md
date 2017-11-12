@@ -1,1 +1,2 @@
 - https://github.com/arun-gupta/docker-scripts/blob/master/swarm-mode-machine.sh
+- https://www.digitalocean.com/community/tutorials/how-to-configure-the-linux-firewall-for-docker-swarm-on-ubuntu-16-04
