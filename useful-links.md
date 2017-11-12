@@ -1,0 +1,1 @@
+- https://github.com/arun-gupta/docker-scripts/blob/master/swarm-mode-machine.sh
