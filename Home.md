@@ -8,3 +8,9 @@ docker-machine ssh <machine>
 
 sudo -i
 ```
+
+# clearing vbox interfaces
+
+```
+sudo ifconfig vboxnet0 down && sudo ifconfig vboxnet0 up
+``
